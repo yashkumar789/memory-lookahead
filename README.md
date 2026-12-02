@@ -40,4 +40,4 @@ The present model assumes isolated load probes, independent edges, ordered store
 
 ## Implementation credit
 
-Codex generated and tested this educational implementation at Yash Kumar's request. The paper and its FPGA results are the work of the cited authors. All bundled traces are synthetic.
+The paper and its FPGA results are the work of the cited authors. All bundled traces are synthetic.
